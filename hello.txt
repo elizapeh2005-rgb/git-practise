@@ -1,0 +1,2 @@
+Hello, My name is Elizabeth.
+This is my first Git project.
