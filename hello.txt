@@ -1,2 +1,4 @@
 Hello, My name is Elizabeth.
 This is my first Git project.
+I'M learning Git and GitHub.
+This is my second change.
