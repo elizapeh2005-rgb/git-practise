@@ -2,3 +2,4 @@ Hello, My name is Elizabeth.
 This is my first Git project.
 I'M learning Git and GitHub.
 This is my second change.
+I'm getting better at git everyday.
